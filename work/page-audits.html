@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page Audits | Kate Kalcevich</title>
+    <meta
+      name="description"
+      content="How I developed a community-powered accessibility evaluation service at Fable, took it into beta, and revised the methodology after customer use exposed reliability issues."
+    />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Page Audits | Kate Kalcevich" />
+    <meta
+      property="og:description"
+      content="How I developed a community-powered accessibility evaluation service at Fable, took it into beta, and revised the methodology after customer use exposed reliability issues."
+    />
+    <meta property="og:site_name" content="Kate Kalcevich" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#1e3448" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/site.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <div class="header-top">
+          <a class="site-name" href="../index.html">Kate Kalcevich</a>
+          <p class="header-tag">Product and design leader</p>
+        </div>
+        <span class="header-rule" aria-hidden="true"></span>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <article>
+        <header class="cs-header wrap has-small-door">
+          <span class="cs-door" aria-hidden="true">01</span>
+          <p class="cs-overline label">
+            <span class="visually-hidden">Project 01</span>
+            <span class="muted">Page Audits</span>
+          </p>
+          <h1>Building a community-powered accessibility evaluation service</h1>
+          <div class="cs-intro">
+            <p class="deck">I developed the evaluation methodology, protocol, and tester training for Page Audits, and supported the UI design. After the beta launched, I revised the methodology to address consistency issues that real customer use exposed.</p>
+            <p class="adoption">Higher usage than 2 of 5 existing offerings by month 3.</p>
+          </div>
+          <dl class="meta">
+            <div><dt>Company</dt><dd>Fable</dd></div>
+            <div><dt>My contribution</dt><dd>Led evaluation methodology, protocol, and tester training<span class="detail">Supported UI design</span></dd></div>
+            <div><dt>Timeline</dt><dd>Beta launch · Fall 2025<span class="detail">Protocol update · Summer 2026</span></dd></div>
+          </dl>
+        </header>
+        <div class="wrap cs-hero">
+            <figure class="evidence hero-figure">
+              <div class="media shot"><img src="../images/page-audits/pa-overview.webp" alt="Results view for a demonstration audit, with an overview of issues across the four accessibility principles, a conformance status chart, an issues by level chart and the audit scope." width="1407" height="972" /></div>
+              <figcaption>Results for a demonstration audit: conformance status, issues by level with guided and automated tests shown separately, and the audit scope.</figcaption>
+            </figure>
+        </div>
+        <div class="wrap">
+          <section class="cs-section">
+            <h2>Opportunity and scope</h2>
+            <div class="cs-body">
+              <p>Fable was known for accessibility insights grounded in human experience. Customers also needed compliance-oriented evaluation, a category commonly served by automated tools, which find some issues, and expert-led audits, which assess more deeply.</p>
+              <p>Fable had a differentiated asset for that need: a community of people with disabilities who could evaluate digital experiences from their own experience with barriers and an existing platform to distribute work to the community. I saw an opportunity to extend those capabilities into the adjacent market in a scalable way. The challenge was turning that community into a repeatable offering that customers could request at scale.</p>
+            </div>
+          </section>
+          <section class="cs-section">
+            <h2>Service design and the trade-off</h2>
+            <div class="cs-body">
+              <p>I designed the service around a deliberately bounded methodology: clear evaluation steps, structured issue capture, training for community members and a delivery process that could repeat across requests. I ran the methodology testing with our community.</p>
+              <dl class="decision">
+                <div><dt>Scope</dt><dd>A faster, practical way to deliver meaningful accessibility insights: barriers experienced by people with disabilities, plus evaluation against selected auditing criteria.</dd></div>
+                <div><dt>Limits</dt><dd>Not another automated scanner, and not the completeness of an expert audit.</dd></div>
+                <div><dt>Trade-off</dt><dd>Gave up the depth of a comprehensive expert-led audit for scalability and speed.</dd></div>
+              </dl>
+            </div>
+            <div class="cs-full">
+            <figure class="evidence">
+              <div class="media shot"><img src="../images/page-audits/pa-audit-detail.webp" alt="Audit view for the demonstration audit, listing WCAG criteria with an outcome, a test method of guided, automated or mixed, the issues identified and the conformance level." width="1407" height="800" loading="lazy" decoding="async" /></div>
+              <figcaption>The audit view for the same demonstration audit. Each WCAG criterion carries an outcome, a test method (guided, automated or mixed) and its issues.</figcaption>
+            </figure>
+            </div>
+          </section>
+
+          <section class="cs-section cs-feature">
+            <h2>Beta findings</h2>
+            <div class="cs-body">
+              <div class="triad">
+                <div>
+                  <h3>What customers expected</h3>
+                  <p>Some customers expected a service closer to an expert-led audit with detailed issue descriptions, code snippets, and screenshots. I also heard that they wanted to test mobile and web apps, not just static web pages.</p>
+                </div>
+                <div>
+                  <h3>What delivery exposed</h3>
+                  <p>Results were not always as consistent as customers needed. Customers who fixed a problem and repeated an audit expected that new issues would not reappear simply because the evaluation team had changed.</p>
+                </div>
+                <div>
+                  <h3>What I changed</h3>
+                  <p>I revisited the methodology itself. I created and iterated on a revised protocol, with an update in summer 2026. Evaluation of changes based on real customer data is currently underway.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="cs-section">
+            <h2>Results</h2>
+            <div class="cs-body">
+              <p>The beta launched in fall 2025. By month three, usage was higher than two of Fable’s five existing offerings.</p>
+              <p>The comparison is monthly usage at the end of the three-month beta against monthly usage of prototype reviews and QA sessions.</p>
+              <p>Usage showed that the offering was valuable to our customers.</p>
+            </div>
+          </section>
+          <section class="cs-section">
+            <h2>What I learned</h2>
+            <div class="cs-body">
+              <p>Adoption showed demand for the service. Dependable delivery depended on methodology, tester training, and consistency, and that is where my work continued after launch.</p>
+              <p>Positioning followed from the same issue. Fable’s differentiated approach created a responsibility to describe the service accurately. A relaunch as “Compliance Check” is planned, to fit customers’ mental models of what an audit means.</p>
+            </div>
+          </section>
+        </div>
+      </article>
+      <div class="wrap">
+        <div class="next">
+          <span class="next-door" aria-hidden="true">02</span>
+          <span>
+            <span class="label muted">Next project</span>
+            <a class="next-link" href="../work/screeners.html"><span class="next-title">Participant screening</span></a>
+            <span>Expanding customer choice without overwhelming an already complex research workflow.</span>
+          </span>
+        
+          <a class="back" href="../index.html#work"><svg width="22" height="14" viewBox="0 0 22 14" fill="none" aria-hidden="true"><path d="M22 7H2M7.5 1.5 2 7l5.5 5.5" stroke="currentColor" stroke-width="1.5"/></svg>Back to all work</a>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p style="margin: 0">© 2026 Kate Kalcevich</p>
+        <ul>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+  </body>
+</html>

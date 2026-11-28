@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cognitive Accessibility Research Assistant | Kate Kalcevich</title>
+    <meta
+      name="description"
+      content="An internal experiment in evidence-grounded accessibility guidance: could a restricted evidence base support useful answers while keeping sources and limits visible?"
+    />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Cognitive Accessibility Research Assistant | Kate Kalcevich" />
+    <meta
+      property="og:description"
+      content="An internal experiment in evidence-grounded accessibility guidance: could a restricted evidence base support useful answers while keeping sources and limits visible?"
+    />
+    <meta property="og:site_name" content="Kate Kalcevich" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#1e3448" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/site.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <div class="header-top">
+          <a class="site-name" href="../index.html">Kate Kalcevich</a>
+          <p class="header-tag">Product and design leader</p>
+        </div>
+        <span class="header-rule" aria-hidden="true"></span>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <article>
+        <header class="cs-header wrap has-small-door">
+          <span class="cs-door" aria-hidden="true">03</span>
+          <p class="cs-overline label">
+            <span class="visually-hidden">Project 03</span>
+            <span class="muted">Cara — Cognitive Accessibility Research Assistant</span>
+          </p>
+          <h1>Building useful AI with limited data</h1>
+          <div class="cs-intro">
+            <p class="deck">An internal experiment to discover if a restricted evidence base could support useful accessibility guidance using retrieval augmented generation (RAG). Built using ChatGPT and Codex and hosted as limited access OpenAI site.</p>
+            <p class="adoption">Tested 45 outputs manually to confirm guardrails worked.</p>
+          </div>
+          <dl class="meta">
+            <div><dt>Company</dt><dd>Fable</dd></div>
+            <div><dt>My contribution</dt><dd>AI product experimentation, RAG, guardrails, responsible AI</dd></div>
+            <div><dt>Status</dt><dd>Internal proof of concept</dd></div>
+          </dl>
+        </header>
+        <div class="wrap cs-hero">
+          <div class="lead-split">
+            <figure class="evidence">
+              <div class="media shot"><img src="../images/cara/cara-answer-crop.webp" alt="A Cara answer to the question what should we consider when designing a multi-step checkout. A short response is followed by four separate panels: what participants reported, with direct participant evidence; what W3C recommends; Cara’s analysis with a stated uncertainty; and prioritized recommendations with rationale and what to validate. Citation tags link statements to sources." width="1200" height="2701" decoding="async" /><span class="marker" style="left:94.35%;top:15.8%" aria-hidden="true">1</span><span class="marker" style="left:94.35%;top:42.6%" aria-hidden="true">1</span><span class="marker" style="left:94.35%;top:52.8%" aria-hidden="true">2</span><span class="marker" style="left:94.35%;top:66.0%" aria-hidden="true">3</span><span class="marker" style="left:36.5%;top:47.7%" aria-hidden="true">4</span></div>
+              <figcaption>A Cara answer to a question about multi-step checkout, from the internal proof of concept.</figcaption>
+            </figure>
+            <div class="layers-wrap">
+              <h2 class="layers-title">Layered results</h2>
+              <ol class="layers">
+                <li><span><strong>Evidence.</strong> Participant excerpts and W3C guidance, shown separately. W3C is labelled as normative (WCAG) or informative (a Working Group Note).</span></li>
+                <li><span><strong>Cara’s analysis.</strong> Labelled as interpretation, not a participant finding, with any uncertainty specified.</span></li>
+                <li><span><strong>Recommendations.</strong> Prioritized, each with a rationale and what to validate.</span></li>
+                <li><span><strong>Source references.</strong> Citation tags tie each statement to a source listed in the sources panel.</span></li>
+              </ol>
+              <p class="note-foot">Participant evidence is kept separate from W3C guidance in the sources panel. In this example, the retrieved sources include both participant excerpts and W3C guidance.</p>
+            </div>
+          </div>
+        </div>
+        <div class="wrap">
+          <section class="cs-section">
+            <h2>Experiment brief</h2>
+            <div class="cs-body">
+              <p>Fable customers often asked for accessibility best-practice guidance before they were ready to start designing a feature or flow. At the same time, our roadmap included AI-based research assistance. I saw an opportunity to address the immediate question and test what a constrained, evidence-grounded assistant would require.</p>
+              <dl class="decision brief">
+                <div><dt>Question</dt><dd>Could AI provide useful directional guidance without presenting unsupported advice as participant insight? That needed retrieval-augmented generation (RAG), explicit guardrails and traceability to the underlying evidence.</dd></div>
+                <div><dt>Permitted evidence</dt><dd>Fable-owned research transcripts from testing on Fable’s own products, plus relevant W3C guidance. Customer research data was excluded.</dd></div>
+                <div><dt>Hypothesis</dt><dd>Roughly 50 transcripts might be enough to cross the threshold of utility for the questions we wanted to answer, with W3C guidance covering gaps.</dd></div>
+                <div><dt>Evaluation purpose</dt><dd>Internal evaluation, not customer release: to learn whether the system worked and what guardrails and guide the future engineering build.</dd></div>
+              </dl>
+              <figure class="evidence">
+                <div class="media shot"><img src="../images/cara/cara-ask-crop.webp" alt="The Cara start screen: the heading Ask a cognitive accessibility question, a short description, and a question box with an Ask Cara button." width="1200" height="814" loading="lazy" decoding="async" /></div>
+                <figcaption>Where users ask a question. Cara states that it analyzes described experiences and does not browse or test a live product.</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="cs-section has-aside">
+            <div class="cs-body">
+              <h2>Making answers inspectable</h2>
+              <p>Because Cara was built for internal evaluation, I made a deliberate trade-off: expose more information than a finished product normally would, so each answer can be inspected across the four layers above. That density increased cognitive effort for reviewers, but it made traceability and accuracy easier to evaluate, and the immediate task was to learn whether the system worked.</p>
+
+	      <h2>What I learned</h2>
+              <p>For the questions we evaluated, the evidence base proved useful and the guardrails rarely made the system unable to answer. The cases it appropriately declined included subjects such as medical diagnosis that fell outside its intended scope.</p>
+              <p>The standards-based material provided an additional source when transcript evidence was sparse. The proof of concept supported the feasibility of this particular approach under the constraints we had.</p>
+
+
+              <h2>What remained unresolved</h2>
+              <p>The experiment did not resolve when AI assistance should become available to an individual customer. One option is to wait until that customer has accumulated enough research data to produce useful answers. Another is to provide a stable foundational dataset that offers value earlier. Both raise questions about relevance, permissions and user expectations.</p>
+              <p>What we gained was evidence that can inform architecture decisions when the engineering team is ready to make them.</p>
+            </div>
+            <figure class="evidence cs-aside">
+              <div class="media shot"><img src="../images/cara/cara-sources-crop.webp" alt="The Cara sources panel for the checkout answer: counts of Fable research chunks and W3C sections, a legend, and two source cards. One is a Fable research excerpt from a participant, with a link to read the excerpt. The other is the normative WCAG Redundant Entry criterion, with a link to open the W3C section and a note on its status." width="756" height="2378" loading="lazy" decoding="async" /></div>
+              <figcaption>The sources panel for the checkout answer, shortened to one participant excerpt and the WCAG criterion. Evidence types are labelled.</figcaption>
+            </figure>
+          </section>
+        </div>
+      </article>
+      <div class="wrap">
+        <div class="next">
+          <span class="next-door" aria-hidden="true">04</span>
+          <span>
+            <span class="label muted">Next project</span>
+            <a class="next-link" href="../work/self-guided-research.html"><span class="next-title">Self-guided research</span></a>
+            <span>Translating human guidance into intuitive, independently completed tasks.</span>
+          </span>
+        
+          <a class="back" href="../index.html#work"><svg width="22" height="14" viewBox="0 0 22 14" fill="none" aria-hidden="true"><path d="M22 7H2M7.5 1.5 2 7l5.5 5.5" stroke="currentColor" stroke-width="1.5"/></svg>Back to all work</a>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p style="margin: 0">© 2026 Kate Kalcevich</p>
+        <ul>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+  </body>
+</html>

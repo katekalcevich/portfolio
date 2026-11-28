@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Participant screening | Kate Kalcevich</title>
+    <meta
+      name="description"
+      content="How I designed more flexible participant targeting at Fable: bounded screening options, marketplace fulfillment and a reorganized request workflow."
+    />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Participant screening | Kate Kalcevich" />
+    <meta
+      property="og:description"
+      content="How I designed more flexible participant targeting at Fable: bounded screening options, marketplace fulfillment and a reorganized request workflow."
+    />
+    <meta property="og:site_name" content="Kate Kalcevich" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#1e3448" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/site.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <div class="header-top">
+          <a class="site-name" href="../index.html">Kate Kalcevich</a>
+          <p class="header-tag">Product and design leader</p>
+        </div>
+        <span class="header-rule" aria-hidden="true"></span>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <article>
+        <header class="cs-header wrap has-small-door">
+          <span class="cs-door" aria-hidden="true">02</span>
+          <p class="cs-overline label">
+            <span class="visually-hidden">Project 02</span>
+            <span class="muted">Participant screening</span>
+          </p>
+          <h1>Designing more flexible participant targeting</h1>
+          <div class="cs-intro">
+            <p class="deck">I used customer transcripts and support tickets to understand demand, spotted a fulfillment gap in our existing community, and won the resources to add a new recruitment build to the initiative. I built a prototype that added screening to the existing research workflow and led development of the screening questions.</p>
+            <p class="adoption">Turned complex service delivery into a simple user interface.</p>
+          </div>
+          <dl class="meta">
+            <div><dt>Company</dt><dd>Fable</dd></div>
+            <div><dt>My contribution</dt><dd>Shaped the product approach, redesigned the request flow, and made recruitment recommendations.</dd></div>
+            <div><dt>Status</dt><dd>In active development<span class="detail">Customer beta planned</span></dd></div>
+          </dl>
+        </header>
+        <div class="wrap cs-hero">
+              <div class="compare">
+                <figure class="evidence compare-item">
+                  <p class="compare-label">Before</p>
+                  <div class="media shot"><img src="../images/screeners/screeners-compare-before.webp" alt="The original audience section of the request form: accommodation type options, device type options, a More customization accordion with operating system, accommodation and browser dropdowns, and a separate Niche audiences section." width="895" height="1500" loading="lazy" decoding="async" /></div>
+                  <figcaption>The original audience section. Customization sits in an accordion, with niche audiences separate.</figcaption>
+                </figure>
+                <figure class="evidence compare-item">
+                  <p class="compare-label">Proposed design</p>
+                  <div class="media shot"><img src="../images/screeners/screeners-compare-proposed.webp" alt="The proposed participant section of the request form: accommodation type and device type options, then one collapsible Screen participants group with operating system, browser, accommodation, gender, age group, ethnicity and country checkboxes, and an Unlikely to find participants message below the selections." width="1200" height="2284" loading="lazy" decoding="async" /><span class="marker" style="left:94.08%;top:58.40%" aria-hidden="true">1</span><span class="marker" style="left:94.08%;top:44.50%" aria-hidden="true">2</span><span class="marker" style="left:94.08%;top:77.10%" aria-hidden="true">3</span></div>
+                  <figcaption>The proposed participant section, with demonstration selections. Screening criteria sit in one group, with a message that flags when participants are unlikely to be found.</figcaption>
+                </figure>
+              </div>
+              <ol class="notes">
+                <li><strong>Related options grouped.</strong> Operating system, browser, assistive technology, gender, age group, ethnicity and country sit together in one Screen participants group.</li>
+                <li><strong>Required and optional.</strong> Accommodation type and device type stay up front as the core selections. Screening sits in a collapsible group that shows how many criteria are selected. An Unlikely to find participants message appears under the selections to flag fulfillment risk while the customer plans.</li>
+                <li><strong>More consistent controls.</strong> Compact checkbox groups in horizontal rows replace the dropdowns used for customization before. These allow users to see all available options at a glance, use multi-select, and complete the form faster.</li>
+              </ol>
+        </div>
+        <div class="wrap">
+          <section class="cs-section">
+            <h2>Demand and constraints</h2>
+            <div class="cs-body">
+              <p>Customers increasingly expected to recruit participants by demographics and behaviours, not only by disability technology and access needs. Meeting that expectation took more than new form fields. It meant new decisions about participant data, recruitment, privacy and fulfillment.</p>
+              <p>Fable’s specialized audience is a differentiator, and it is also a constraint. Every additional filter can narrow the pool of eligible participants. The product needed to offer meaningful targeting without promising what the marketplace could not reliably fulfill. Customer and prospect conversations gave directional evidence of demand.</p>
+            </div>
+          </section>
+          <section class="cs-section">
+            <h2>Iterating on the approach</h2>
+            <div class="cs-body">
+              <p>The obvious option was free-form screening: let customers ask any qualifying question. That was refined to a product usage question — our most common ask. After stakeholder discussions on fulfilment, we pivoted and I proposed predefined screening questions, based on participant attributes Fable could collect and maintain. Open questions will be revisited later.</p>
+              <figure class="evidence">
+                <div class="media shot"><img src="../images/screeners/screeners-open-prototype.webp" alt="An early prototype of the request form: a Product use case field with the prompt Write a use case that can be answered with Yes or No, a text box, Yes and No options for participants who answer, a Show examples link, and Account access options." width="1555" height="798" loading="lazy" decoding="async" /></div>
+                <figcaption>The second prototype used product questions: customers wrote their own use case for participants to answer Yes or No. This prototype was discarded.</figcaption>
+              </figure>
+              <dl class="decision">
+                <div><dt>Chosen</dt><dd>Predefined screening questions and participant attributes Fable can collect and maintain.</dd></div>
+                <div><dt>Why</dt><dd>Known answers can support estimates of fulfillment probability.</dd></div>
+                <div><dt>Why</dt><dd>Curated questions reduce opportunities to request disallowed disability, health-related or other sensitive personal information.</dd></div>
+                <div><dt>Trade-off</dt><dd>Less customization at first, intended to make the service easier to manage and govern and more predictable to fulfill.</dd></div>
+              </dl>
+            </div>
+          </section>
+          <section class="cs-section">
+            <h2>Results</h2>
+            <div class="cs-body">
+              <p>The interface was only one part of the design. More filters meant reconsidering three things behind the screen, because the product promise depended on the health of the underlying community marketplace.</p>
+              <dl class="decision">
+                <div><dt>Recruitment</dt><dd>How Fable recruits participants.</dd></div>
+                <div><dt>Information</dt><dd>How participant profile information is kept up to date.</dd></div>
+                <div><dt>Audience</dt><dd>How Fable responds when a request targets a narrow audience.</dd></div>
+              </dl>
+              <p>I won approval to change to how testers are pulled into research leading to Engineering building the backend needed to support the new approach.</p>
+            </div>
+          </section>
+          <section class="cs-section">
+            <h2>What I learned</h2>
+            <div class="cs-body">
+              <p>Creating a request was already a layered workflow: choose an assistive technology, choose a research method, provide participant information, with extra customization in its own accordion. Attaching a separate screening section would have made it longer and busier.</p>
+              <p>I used the new capability to rethink the whole flow. I combined related customization and screening options, grouped demographic criteria separately from behavioural questions, and made clear that extra screening was optional. The required technology selection stayed the core step.</p>
+              <p>The goal was not fewer decisions or faster completion. More targeting takes more thought. The aim was to make that complexity feel organized and approachable.</p>
+            </div>
+          </section>
+        </div>
+      </article>
+      <div class="wrap">
+        <div class="next">
+          <span class="next-door" aria-hidden="true">03</span>
+          <span>
+            <span class="label muted">Next project</span>
+            <a class="next-link" href="../work/cara.html"><span class="next-title">Cognitive Accessibility Research Assistant</span></a>
+            <span>Testing whether evidence-grounded AI can be useful with a limited dataset.</span>
+          </span>
+        
+          <a class="back" href="../index.html#work"><svg width="22" height="14" viewBox="0 0 22 14" fill="none" aria-hidden="true"><path d="M22 7H2M7.5 1.5 2 7l5.5 5.5" stroke="currentColor" stroke-width="1.5"/></svg>Back to all work</a>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p style="margin: 0">© 2026 Kate Kalcevich</p>
+        <ul>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+  </body>
+</html>
