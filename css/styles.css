@@ -78,6 +78,7 @@ a:hover { color: #fff; text-decoration-thickness: 2px; }
 
 .building { position: absolute; inset: 0; }
 .building-video { position: absolute; inset: 0;
+  background: url("../images/building-poster.webp") center / cover no-repeat;
   -webkit-mask-image: linear-gradient(to right, transparent, #000 13%, #000 87%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
   -webkit-mask-composite: source-in;
   mask-image: linear-gradient(to right, transparent, #000 13%, #000 87%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
