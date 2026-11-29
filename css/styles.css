@@ -49,8 +49,6 @@ a:hover { color: #fff; text-decoration-thickness: 2px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--pad); }
 
-.skip { position: absolute; left: var(--pad); top: -4rem; z-index: 20; padding: 0.6rem 1rem; background: var(--sage); color: var(--deep); font-weight: 700; }
-.skip:focus { top: 0.75rem; }
 
 /* ==========================================================================
    Header and footer
@@ -79,11 +77,12 @@ a:hover { color: #fff; text-decoration-thickness: 2px; }
 .stage { position: relative; container-type: inline-size; width: min(100%, calc((100svh - 6.5rem) * 1.393)); aspect-ratio: 1120 / 804; justify-self: start; }
 
 .building { position: absolute; inset: 0; }
-.building video { display: block; width: 100%; height: 100%; object-fit: cover;
+.building-video { position: absolute; inset: 0;
   -webkit-mask-image: linear-gradient(to right, transparent, #000 13%, #000 87%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
   -webkit-mask-composite: source-in;
   mask-image: linear-gradient(to right, transparent, #000 13%, #000 87%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
   mask-composite: intersect; }
+.building video { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .door { position: absolute; }
 .door a, .door .door-label { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 2px; text-decoration: none; }
@@ -218,11 +217,6 @@ figure { margin: 0; }
 .next-door { width: 5rem; aspect-ratio: 4 / 5; border-radius: 2px; }
 .next-title { display: block; margin: 0.15rem 0; color: var(--ink); font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 750; line-height: 1.1; letter-spacing: -0.025em; }
 
-dialog.lightbox { max-width: min(96vw, 110rem); max-height: 94vh; padding: 0; border: 0; background: var(--deep); color: var(--ink); }
-dialog.lightbox::backdrop { background: rgb(10 18 26 / 0.88); }
-dialog.lightbox img { width: auto; max-width: 100%; max-height: 80vh; margin-inline: auto; }
-dialog.lightbox .lb-bar { display: flex; align-items: start; justify-content: space-between; gap: 1rem; padding: 0.75rem 1rem; font-size: 0.9375rem; }
-dialog.lightbox button { padding: 0.4rem 0.8rem; border: 0; background: var(--sage); color: #13201d; font: inherit; font-weight: 700; cursor: pointer; }
 
 /* Motion: light hover feedback, off when motion is reduced. The building video is paused in JS under the same setting. */
 @media (prefers-reduced-motion: no-preference) {
@@ -267,9 +261,6 @@ dialog.lightbox button { padding: 0.4rem 0.8rem; border: 0; background: var(--sa
 .media.is-cropped::after { content: ''; position: absolute; inset: auto 0 0 0; height: 22%; background: linear-gradient(transparent, rgb(30 52 72 / 0.9)); pointer-events: none; }
 .media.shot .view-larger { z-index: 1; }
 .set > li { min-width: 0; align-self: start; }
-dialog.lightbox { overflow: auto; }
-dialog.lightbox .lb-bar { position: sticky; top: 0; z-index: 1; background: var(--deep); }
-dialog.lightbox.is-tall img { width: min(100%, 56rem); max-height: none; }
 .cs-body h3 { margin: 2rem 0 0.5rem; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; }
 .cs-body h3:first-child { margin-top: 0; }
 .cs-body .status { margin-bottom: 1.25rem; }
@@ -281,7 +272,7 @@ dialog.lightbox.is-tall img { width: min(100%, 56rem); max-height: none; }
 .transcript { max-width: var(--measure); margin-top: 1rem; }
 .transcript summary { cursor: pointer; color: var(--ink); font-weight: 650; }
 .transcript p { margin: 0.75rem 0 0; }
-@media print { .site-nav, .view-larger, .skip { display: none; } body { background: #fff; color: #000; } }
+@media print { .site-nav, .view-larger { display: none; } body { background: #fff; color: #000; } }
 
 /* Earlier-career case studies */
 .when { margin: 0; color: var(--ink); font-size: 0.9375rem; font-weight: 600; }
@@ -596,7 +587,6 @@ dialog.lightbox.is-tall img { width: min(100%, 56rem); max-height: none; }
 .pp-head { padding-block: clamp(0.75rem, 1.8vw, 1.25rem) clamp(1.25rem, 3vw, 2rem); }
 .pp-jump ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
 .pp-jump a { font-weight: 650; }
-.live { padding: 0.1rem 0.6rem; border: 1px solid var(--sage); border-radius: 999px; color: var(--sage); font-size: 0.875rem; font-weight: 650; line-height: 1.5; }
 
 /* Case study: back link inside next-project box; header tagline */
 .next { position: relative; }

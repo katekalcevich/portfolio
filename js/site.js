@@ -1,21 +1,4 @@
-// "View larger" buttons open the image in a dialog. This is the only script on the site.
-const dialog = document.querySelector('dialog.lightbox');
-if (dialog) {
-  const img = dialog.querySelector('img');
-  const caption = dialog.querySelector('#lb-caption');
-  document.querySelectorAll('[data-lightbox]').forEach((button) => {
-    button.addEventListener('click', () => {
-      img.src = button.dataset.lightbox;
-      img.alt = button.dataset.alt || '';
-      caption.textContent = button.dataset.caption || '';
-      dialog.classList.toggle('is-tall', button.dataset.tall === '1');
-      dialog.scrollTop = 0;
-      dialog.showModal();
-    });
-  });
-  dialog.querySelector('[data-lb-close]').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
-}
+// Homepage only. Three small jobs: door highlights, the building video, and the contact email.
 
 // On the homepage, pointing at (or tabbing to) a project in the list lights up its door on the building, and the other way round.
 document.querySelectorAll('[data-door]').forEach((el) => {
